@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3DDC84&center=true&vCenter=true&width=600&lines=ROS+%2B+TurtleBot+Autonomy+Software;Embedded+Systems+%7C+Bare-Metal+C+on+STM32;Rover+Software+%40+SIRI;Hardware+%2B+Software+%3D+Working+Robots" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3DDC84&center=true&vCenter=true&width=600&lines=ESP32+%2B+FreeRTOS+Smart+Hardware;ROS+%2B+TurtleBot+Autonomy+Software;Embedded+Systems+%7C+Bare-Metal+C+on+STM32;Rover+Software+%40+SIRI;Hardware+%2B+Software+%3D+Working+Robots" alt="typing intro"/>
 </p>
 
 <p align="center">
@@ -47,29 +47,25 @@ I build systems where hardware meets software: register-level firmware on microc
 
 | Impact | Project |
 |:--|:--|
-| 🌊 Engineered retrieval of a **10.4 t** capsule from **4,000 m** below sea level | Artemis II Orion recovery fixture |
-| 📉 Cut resonant bridge displacement by **76.6%** | Dual-TMD vibration suppression |
-| ⚡ Harvested **1.88 mW** passively from structural vibration | Dual-TMD energy harvesting |
-| 🧮 Built a **7-DOF** constrained dynamics model with Baumgarte stabilisation | Dual-TMD system |
+| 💡 Designed a **custom KiCad PCB** with a MOSFET **RGBW LED driver**, multi-task **FreeRTOS** firmware and **Zigbee** mesh control | Smart lamp (from scratch) |
+| 🫀 Measured **heart rate and SpO₂ (95 to 97%)** through a cascaded **op-amp band-pass front end** (0.94 to 3.8 Hz) with 50 Hz mains rejection | Pulse oximeter |
+| 🧭 Released a **ROS 2** wall-following package (v1.0) and **ArUco**-based room mapping, distributed across a **Raspberry Pi robot and laptop** | TurtleBot3 autonomy |
+| ⚡ Harvested **1.88 mW** passively from structural vibration, predicted by a **7-DOF** constrained model with **Baumgarte stabilisation** | Dual-TMD energy harvesting |
 | 🔌 Fused **2 STM32s** and **5 interfaces** (SPI, I2C, UART, PWM, LiDAR capture) in bare-metal C | Escape room control system |
 | 🛰️ Delivered **error-corrected telemetry** and pathfinding under communication latency | Autonomous planetary navigation |
 | 🏠 Deployed **multi-platform IoT** smart-home systems for real clients | AmiNY Services internship |
 | 📈 Founded an **AI-automated** business with **data-driven pricing** models, run during university breaks | E-commerce founder |
-
 ---
 
 ## 🔭 What I'm Working On
 
 ```yaml
 current_focus:
-  - project: "ROS + TurtleBot"
-    role: "Robotics Software Specialist | ROS Navigation and Simulation"
-    topics: [autonomous navigation, LiDAR and odometry integration, robot simulation, closed-loop motion control]
   - project: "SIRI | Sydney Interplanetary Rover Initiative"
-    role: "Lander Test Module Specialist"
-    topics: [test module design, hardware verification and validation, model-based systems engineering, lunar and Mars rover systems]
+    role: "Robotic Arm Specialist"
+    topics: [manipulator kinematics, joint actuator and torque sizing, end-effector design, sample handling for lunar and Mars rovers]
   - project: "University of Sydney coursework"
-    units: [Mechanics of Solids, Electrical Circuits and Devices (MOSFETs and BJTs), Manufacturing Engineering, Object Oriented Design]
+    units: [System Dynamics and Control (AMME3500), Power Electronics (ELEC3204), Machine Learning for Engineering (ENGG2112), Interdisciplinary Engineering Design (ENGG3112)]
 learning_next: [SLAM, path planning, computer vision]
 ```
 
@@ -84,7 +80,9 @@ learning_next: [SLAM, path planning, computer vision]
   <img src="./assembly-icon.svg" height="48" alt="Assembly"/>
 </td>
 <td align="center"><b>Robotics and Embedded</b><br/>
-  <img src="https://skillicons.dev/icons?i=ros,arduino,raspberrypi,linux,ubuntu" height="48" alt="ROS, Arduino, Raspberry Pi, Linux, Ubuntu"/>
+  <img src="https://skillicons.dev/icons?i=ros,opencv,raspberrypi,linux,ubuntu" height="48" alt="ROS, OpenCV, Raspberry Pi, Linux, Ubuntu"/><br/>
+  <img src="https://skillicons.dev/icons?i=arduino" height="48" alt="Arduino"/>
+  <img src="./embedded-icons.svg" height="48" alt="STM32, ESP32, FreeRTOS, Zigbee"/>
 </td>
 </tr>
 <tr>
@@ -93,7 +91,8 @@ learning_next: [SLAM, path planning, computer vision]
   <img src="https://skillicons.dev/icons?i=autocad" height="48" alt="AutoCAD"/>
 </td>
 <td align="center"><b>Development Tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,latex" height="48" alt="Git, GitHub, VS Code, LaTeX"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,latex,cmake" height="48" alt="Git, GitHub, VS Code, LaTeX, CMake"/>
+  <img src="./whatsapp-icon.svg" height="48" alt="WhatsApp Business"/>
 </td>
 </tr>
 </table>
@@ -101,22 +100,28 @@ learning_next: [SLAM, path planning, computer vision]
 <p align="center">
   <img src="https://img.shields.io/badge/STM32-Bare--Metal%20C-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white"/>
   <img src="https://img.shields.io/badge/Assembly-STM32CubeIDE-525252?style=flat-square&logo=assemblyscript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ROS-TurtleBot-22314E?style=flat-square&logo=ros&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MATLAB-Numerical%20Modelling-0076A8?style=flat-square&logo=mathworks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ESP32-ESP--IDF%20%2B%20FreeRTOS-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Zigbee-Smart%20Home%20Mesh-EB0443?style=flat-square&logo=zigbee&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ROS%202%20Jazzy-TurtleBot3%20%2B%20Gazebo-22314E?style=flat-square&logo=ros&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCV-ArUco%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%2B%2B17-gtest%20%7C%20clang--tidy-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MATLAB-Numerical%20Modelling%20%7C%20FFT-0076A8?style=flat-square&logo=mathworks&logoColor=white"/>
   <img src="https://img.shields.io/badge/SolidWorks-CAD-E2231A?style=flat-square&logo=dassaultsystemes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Fusion%20360%20%2F%20AutoCAD-Design-FF6F00?style=flat-square&logo=autodesk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Fusion%20360%20%2F%20AutoCAD-Design%20%2B%20CAM-FF6F00?style=flat-square&logo=autodesk&logoColor=white"/>
   <img src="https://img.shields.io/badge/KiCad%20%2F%20EasyEDA-PCB%20Design-314CB0?style=flat-square&logo=kicad&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Protocols-SPI%20%7C%20I2C%20%7C%20UART%20%7C%20PWM-38BDF8?style=flat-square"/>
+  <img src="https://img.shields.io/badge/WhatsApp%20Business-Commerce%20Automation-25D366?style=flat-square&logo=whatsapp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Protocols-SPI%20%7C%20I2C%20%7C%20UART%20%7C%20PWM%20%7C%20Zigbee-38BDF8?style=flat-square"/>
 </p>
 
 | Domain | Skills |
 |:--|:--|
-| **Embedded** | Register-level SPI / I2C / UART, interrupts, input capture, PWM actuation, finite state machines |
-| **Robotics** | ROS, TurtleBot, closed-loop motor control, differential steering, graph-based path planning |
-| **Modelling** | Newtonian multi-body dynamics, Baumgarte stabilisation, numerical PDE methods, vibration analysis |
-| **Mechanical** | Structural design under yield and buckling constraints, CAD in SolidWorks and Fusion 360 |
-| **Manufacturing** | Laser cutting, FDM 3D printing, rapid prototyping, design for manufacture, manufacturing process selection |
-| **Software** | Python GUIs and telemetry, data analysis, automation pipelines, Git workflows, object oriented design |
+| **Embedded** | Register-level SPI / I2C / UART, interrupts, input capture, PWM actuation, finite state machines, FreeRTOS task design on ESP32, Zigbee device integration |
+| **Electronics** | Op-amp active filter design, BJT / MOSFET biasing and small-signal analysis, MOSFET LED drivers, KiCad PCB design, oscilloscope and network analyzer debugging |
+| **Robotics** | ROS 2 topics, services and parameters, TurtleBot3, Gazebo simulation, ArUco marker detection, wall following, closed-loop motor control, graph-based path planning |
+| **Modelling** | Newtonian multi-body dynamics, Baumgarte stabilisation, numerical PDE methods, vibration analysis, FFT and peak-detection signal processing |
+| **Mechanical** | Structural design under yield and buckling constraints, combined loading and Mohr's circle, beam deflection, CAD in SolidWorks and Fusion 360 |
+| **Manufacturing** | Laser cutting, FDM 3D printing, 5-axis CNC with Fusion CAM and G-code, composite hand layup, ISO 2768 tolerancing, design for manufacture, process selection |
+| **Software** | C++17 object oriented design and design patterns, gtest, clang-tidy, CMake / colcon, Python GUIs and telemetry, WhatsApp commerce automation, Git workflows |
 
 ---
 
@@ -126,12 +131,40 @@ learning_next: [SLAM, path planning, computer vision]
 <tr>
 <td width="50%" valign="top">
 
+### 💡 Smart Lamp, Built From Scratch
+Custom **KiCad PCB** around an ESP32 module with a MOSFET **RGBW LED driver** and USB-C power input. Multi-task **FreeRTOS** firmware in C++ handles LED control, touch input and **Zigbee** smart-home control, housed in a SolidWorks enclosure designed for manufacture.
+
+`ESP32` `FreeRTOS` `Zigbee` `KiCad` `C++` `SolidWorks`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧭 TurtleBot3 Autonomy in ROS 2
+Released a **wall-following package (v1.0)** with a run-time start/stop service and status topic, plus **ArUco**-based room detection feeding a topological map of connected rooms. Nodes distributed across a **Raspberry Pi robot and laptop**, validated in Gazebo first.
+
+`ROS 2` `C++17` `OpenCV` `Gazebo` `gtest`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🫀 Pulse Oximeter
+Red and IR LED sensing through a cascaded **LM358 band-pass front end** (0.94 to 3.8 Hz, 50 Hz rejected). A 3D-printed SolidWorks finger housing cut ambient light, and **MATLAB FFT and peak detection** gave heart rate and **SpO₂ of 95 to 97%**.
+
+`Analog Design` `Op-Amps` `MATLAB` `SolidWorks`
+
+</td>
+<td width="50%" valign="top">
+
 ### 🔐 Multi-Board Embedded Escape Room
 Bare-metal C across **dual STM32s** with register-level SPI/I2C sensor fusion, interrupt-driven FSM logic, PWM servos, LiDAR input capture and UART telemetry to a **Python GUI**.
 
 `C` `STM32` `SPI` `I2C` `UART` `Python`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌉 Dual-TMD Vibration Suppression & Energy Harvesting
@@ -140,22 +173,12 @@ Bare-metal C across **dual STM32s** with register-level SPI/I2C sensor fusion, i
 `MATLAB` `Dynamics` `Numerical Methods`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🔴 Autonomous Planetary Navigation
 Mars rover software with binary telemetry decoding, parity-based error correction, noise filtering, traversability checks, energy budgeting and **graph-based pathfinding** under comms latency.
 
 `C` `Algorithms` `Telemetry`
-
-</td>
-<td width="50%" valign="top">
-
-### 🚀 Artemis II Orion Recovery Fixture
-Structural steel clamping fixture for deep-sea retrieval of a **10.4 t** capsule from **4,000 m**, sized against yield and buckling with a crane-compatible single-point attachment.
-
-`Structural Design` `CAD`
 
 </td>
 </tr>
@@ -185,7 +208,7 @@ LDR-based sensing with FSM control, timeout-based IDLE management and bidirectio
 
 | Role | Organisation | Period |
 |:--|:--|:--|
-| 🔧 **Engineering Intern** | AmiNY Services, Singapore | Nov 2025 to Mar 2026 |
+| 🔧 **Engineering Intern** | AmiNY Services, Singapore | Nov 2025 to Mar 2026, Nov 2026 to Mar 2027 |
 | 📦 **Founder & Operator** | E-commerce Business, Singapore | Dec 2023 to Present |
 | 🪐 **Lander Test Module Specialist** | SIRI, Sydney Interplanetary Rover Initiative | Current |
 | 💰 **Treasurer** | MoanaSoc | Aug 2026 to Present |
